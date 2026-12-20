@@ -1,5 +1,7 @@
 # subnet-calculator-cli
 
+[![CI](https://github.com/DarkSoul-96/subnet-calculator-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/DarkSoul-96/subnet-calculator-cli/actions/workflows/ci.yml)
+
 **Network, broadcast & usable hosts from any IP/CIDR — offline, in one command.**
 For networking and cybersecurity learners who want the answer *and* the binary behind it. No dependencies, nothing leaves your machine.
 
